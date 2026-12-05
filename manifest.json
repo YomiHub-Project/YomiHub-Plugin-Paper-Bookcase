@@ -1,0 +1,14 @@
+{
+  "id": "yomihub-plugin-paper-bookcase",
+  "name": "YomiHub Plugin Paper & Bookcase",
+  "version": "0.6.8",
+  "minAppVersion": "0.6.8",
+  "dataFiles": [
+    {
+      "path": "data/bookcase_catalog.json",
+      "size": 461,
+      "sha256": "34c9d48942f9fd67c694d7055ee22d83bb6860d2ffdac26dad56d88eb58f5eb1"
+    }
+  ],
+  "changelog": "Initial Method A split for Personal Bookshelf and embedded Google Play Books."
+}

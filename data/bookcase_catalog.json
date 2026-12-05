@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "bookshelfRoute": "/bookshelf",
+  "playBooksRoute": "/playBooks",
+  "hiveBox": "yomihub_bookshelf",
+  "publisherFeeds": [
+    {
+      "id": "kimdong",
+      "name": "NXB Kim Đồng"
+    },
+    {
+      "id": "tre",
+      "name": "NXB Trẻ"
+    },
+    {
+      "id": "ipm",
+      "name": "IPM"
+    },
+    {
+      "id": "amak",
+      "name": "AMAK Books"
+    },
+    {
+      "id": "hikari",
+      "name": "Hikari Light Novel"
+    }
+  ]
+}
