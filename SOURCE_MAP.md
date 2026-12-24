@@ -1,15 +1,15 @@
-# SOURCE_MAP - YomiHub-Plugin-Paper-Bookcase (0.7.0)
+# SOURCE_MAP - YomiHub-Plugin-Paper-Bookcase (0.7.4)
 
 - **Plugin ID:** `yomihub-plugin-paper-bookcase`
 - **Package Dart:** `yomihub_plugin_paper_bookcase`
 - **Tên hiển thị (VI):** Tủ Sách Cá Nhân
 - **Hiển thị trên Android TV (`tvPluginIds`):** Không (ẩn trên TV)
-- **Phiên bản đồng bộ:** `0.7.0` (`minAppVersion`: `0.7.0`)
-- **Thời gian sinh (local):** `2026-12-11 08:50:09 +07:00`
-- **Thời gian sinh (UTC):** `2026-12-11T01:50:09Z`
+- **Phiên bản đồng bộ:** `0.7.4` (`minAppVersion`: `0.7.4`)
+- **Thời gian sinh (local):** `2026-12-24 23:20:07 +07:00`
+- **Thời gian sinh (UTC):** `2026-12-24T16:20:07Z`
 - **Tổng số tệp nguồn:** `15`
-- **Tổng dung lượng:** `376705` bytes
-- **Ghi chú dữ liệu `manifest_patch_070.json`:** Không tìm thấy thư mục data hiện có; cần tính lại size & sha256 trên repo đích.
+- **Tổng dung lượng:** `377395` bytes
+- **Ghi chú dữ liệu `manifest_patch_074.json`:** Không tìm thấy thư mục data hiện có; cần tính lại size & sha256 trên repo đích.
 - **Bảo toàn repo đích:** Giữ nguyên `LICENSE` (GPL-3.0) và thư mục `A.I Brain - Second Brain/` khi chép `source/` và `SOURCE_MAP.md` vào repo đích.
 
 | # | Nguồn (`overlay/...`) | Đích (`source/...`) | Kích thước (bytes) | SHA-256 |
@@ -26,6 +26,6 @@
 | 10 | `overlay/lib/yomihub/bookshelf/ui/bookshelf_home_screen.dart` | `source/lib/yomihub/bookshelf/ui/bookshelf_home_screen.dart` | 68216 | `d2434a44aec2d2a0fcc52ea56e94737d1aef9ee627cf742f93017210a6bd7b8c` |
 | 11 | `overlay/lib/yomihub/bookshelf/ui/bookshelf_scan_screen.dart` | `source/lib/yomihub/bookshelf/ui/bookshelf_scan_screen.dart` | 57413 | `0e0531d0c5a9341aabfca93619a8044be1389b4a1e8d08e466daa2a95f083e3f` |
 | 12 | `overlay/lib/yomihub/bookshelf/ui/bookshelf_series_screen.dart` | `source/lib/yomihub/bookshelf/ui/bookshelf_series_screen.dart` | 39969 | `443ac7e30b31f141b6bec6c7ecb50f23a92a47befc30a99afe9050eff1e5dd24` |
-| 13 | `overlay/lib/yomihub/playbooks/play_books_screen.dart` | `source/lib/yomihub/playbooks/play_books_screen.dart` | 16531 | `efe2e8ae47fda361a924b6f496957f5ea648f0fd79d184091d4d9e7d40d7b9c1` |
-| 14 | `overlay/lib/yomihub/playbooks/playbooks_settings_screen.dart` | `source/lib/yomihub/playbooks/playbooks_settings_screen.dart` | 10232 | `28c14bef1aa1154b755d0e1e2e166582c46e2bfdb7837fd9f8209ea56c716e0a` |
+| 13 | `overlay/lib/yomihub/playbooks/play_books_screen.dart` | `source/lib/yomihub/playbooks/play_books_screen.dart` | 16962 | `e9cfd4fbf02ce978fb0000dda897c0eeb3e859de941dd1550d4b0ee53b983651` |
+| 14 | `overlay/lib/yomihub/playbooks/playbooks_settings_screen.dart` | `source/lib/yomihub/playbooks/playbooks_settings_screen.dart` | 10491 | `937937b4d3367aaa70354e3502193fc6e526935d9e5f1771ee1b42e29095b1f4` |
 | 15 | `overlay/lib/yomihub/playbooks/playbooks_toggle.dart` | `source/lib/yomihub/playbooks/playbooks_toggle.dart` | 2364 | `853234cb60b7ea620635a1f21f95f3f511d59609b2b9083b67273487c228aeae` |
